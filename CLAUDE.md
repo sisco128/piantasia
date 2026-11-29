@@ -7,8 +7,8 @@ lavoro tecnico, spieghi in parole semplici cosa hai cambiato e pubblichi solo do
 ## Il progetto in breve
 
 - E-commerce di Piantasia (miscele di erbe senza tabacco), online su **https://piantasia.eu**.
-  Mercato principale: Germania. I testi del sito sono **in inglese** (non c'è multilingua).
-- Vite + React 18 + TypeScript + Tailwind v4. È una SPA: niente rendering lato server.
+  Mercato principale: Germania. I testi del sito sono **in inglese**; solo il Journal è in più lingue.
+- Vite + React 18 + TypeScript + Tailwind v4. È una SPA, con pagine pre-generate al build per i crawler (vedi SEO).
 - **Hosting: Vercel**, account di Francesco. Ogni push su `main` va in produzione in circa un
   minuto. Se il build fallisce su Vercel, resta online la versione precedente.
 - **Backend: repo `piantapi`** (cartella accanto a questa). Il sito lo chiama su `/api/*`
@@ -45,7 +45,7 @@ aggiornarlo e non usare npm).
 | Home: hero, sezione About, ecc. | `src/app/App.tsx`, `src/app/components/Hero.tsx` |
 | Pagine legali | `src/app/components/{PrivacyPolicy,TermsAndConditions,...}.tsx` |
 | Titolo della scheda per pagina | `useDocumentTitle(...)` dentro ogni pagina |
-| Meta description / Open Graph (uguali per tutto il sito) | `index.html` |
+| Meta description / Open Graph | `index.html` (default) + `scripts/prerender.mjs` (per pagina) |
 | Tariffe di spedizione mostrate | `src/data/shipping.ts` (copia di `piantapi/lib/shipping.ts`) |
 | Colori e font | `src/styles/theme.css`, `src/styles/fonts.css` |
 
@@ -133,17 +133,24 @@ Solo recensioni vere di clienti reali: nell'UE pubblicare recensioni inventate �
 
 ## SEO: come stanno le cose oggi
 
-- Ogni pagina ha un titolo suo (`useDocumentTitle`). Meta description e Open Graph invece sono
-  le stesse per tutte le pagine (in `index.html`).
-- Non esistono `sitemap.xml` né `robots.txt`. Se li aggiungi in `public/`, Vercel li serve
-  prima del rewrite verso `index.html`. Una sitemap scritta a mano va aggiornata a ogni nuovo
-  articolo o prodotto.
-- `vercel.json` rimanda ogni percorso a `index.html`, quindi anche un indirizzo inesistente
-  risponde 200.
-- Google esegue il JavaScript e legge i contenuti, ma meta per pagina, dati
-  strutturati (JSON-LD per Product/Article) e canonical vanno aggiunti nel codice.
+- **Pagine pre-generate.** Dopo `vite build`, `scripts/prerender.mjs` scrive un HTML statico per
+  la home, il Journal, ogni articolo (in ogni lingua) e ogni prodotto, in
+  `dist/<percorso>/index.html`: titolo, meta description, Open Graph, `lang`, canonical,
+  hreflang e il testo già nell'HTML. Serve a chi legge il sito senza JavaScript (crawler delle
+  AI, anteprime dei link). Chi ha JavaScript non vede niente di diverso: il testo statico è
+  nascosto e React lo sostituisce. Le pagine nascono da `articles.json` e `products.json`,
+  quindi un nuovo articolo o prodotto è incluso da solo: non c'è niente da aggiornare a mano.
+- Lo stesso script scrive `sitemap.xml` (con le versioni in ogni lingua) e `robots.txt`.
+  Non metterli in `public/`: verrebbero sovrascritti.
+- Se cambi `index.html` (titolo, meta), controlla che lo script trovi ancora i tag che
+  sostituisce: se non li trova, il build si ferma con un errore chiaro.
+- Le pagine legali e `/checkout/success` non sono pre-generate (non servono ai motori).
+- `vercel.json` rimanda ogni percorso non trovato a `index.html`, quindi anche un indirizzo
+  inesistente risponde 200.
+- Da fare se serve: dati strutturati (JSON-LD per Product/Article).
 Queste sono modifiche al codice, non ai contenuti: proponi cosa fare, spiega l'effetto, falle
-una alla volta e verificale con `pnpm build` + `pnpm preview`.
+una alla volta e verificale con `pnpm build` + `pnpm preview`. Attenzione: `pnpm preview` non
+serve `/blog/<id>` dalla cartella (solo `/blog/<id>/`); Vercel invece sì.
 
 ## Pubblicare
 

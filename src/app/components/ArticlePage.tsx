@@ -94,6 +94,11 @@ export function ArticlePage() {
     const previousLang = root.lang;
     root.lang = article.language || DEFAULT_LANGUAGE;
 
+    // The prerendered HTML (scripts/prerender.mjs) already carries this page's
+    // hreflang links; drop them so they are neither duplicated nor left stale
+    // after navigating to another article inside the app.
+    document.head.querySelectorAll('link[rel="alternate"][hreflang]').forEach((l) => l.remove());
+
     const links: HTMLLinkElement[] = [];
     if (versions.length > 1) {
       const add = (hreflang: string, id: string) => {
