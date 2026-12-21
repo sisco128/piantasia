@@ -121,7 +121,7 @@ export function ArticlePage() {
         <Header />
         <main className="max-w-[1280px] mx-auto px-6 sm:px-8 lg:px-12 py-20 text-center">
           <h1 className="text-3xl text-[#2B5142] mb-4">Article not found</h1>
-          <Link to="/#blog" className="font-sans text-[#8B7BA8] hover:text-[#2B5142] underline">
+          <Link to="/blog" className="font-sans text-[#8B7BA8] hover:text-[#2B5142] underline">
             Back to the journal
           </Link>
         </main>
@@ -146,7 +146,7 @@ export function ArticlePage() {
       <main>
         <div className="max-w-[760px] mx-auto px-6 sm:px-8 pt-4 md:pt-6">
           <Link
-            to="/#blog"
+            to="/blog"
             className="font-sans inline-flex items-center gap-2 text-[#2B5142]/75 hover:text-[#2B5142] transition-colors text-sm"
           >
             <ArrowLeft className="w-4 h-4" />
