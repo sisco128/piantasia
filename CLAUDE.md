@@ -45,7 +45,7 @@ aggiornarlo e non usare npm).
 | Home: hero, sezione About, ecc. | `src/app/App.tsx`, `src/app/components/Hero.tsx` |
 | Pagine legali | `src/app/components/{PrivacyPolicy,TermsAndConditions,...}.tsx` |
 | Titolo della scheda per pagina | `useDocumentTitle(...)` dentro ogni pagina |
-| Meta description / Open Graph (uguali per tutto il sito) | `index.html` |
+| Meta description, Open Graph, canonical, dati strutturati per pagina | `scripts/prerender.mjs` (valori di base in `index.html`) |
 | Tariffe di spedizione mostrate | `src/data/shipping.ts` (copia di `piantapi/lib/shipping.ts`) |
 | Colori e font | `src/styles/theme.css`, `src/styles/fonts.css` |
 
@@ -133,17 +133,27 @@ Solo recensioni vere di clienti reali: nell'UE pubblicare recensioni inventate �
 
 ## SEO: come stanno le cose oggi
 
-- Ogni pagina ha un titolo suo (`useDocumentTitle`). Meta description e Open Graph invece sono
-  le stesse per tutte le pagine (in `index.html`).
-- Non esistono `sitemap.xml` né `robots.txt`. Se li aggiungi in `public/`, Vercel li serve
-  prima del rewrite verso `index.html`. Una sitemap scritta a mano va aggiornata a ogni nuovo
-  articolo o prodotto.
-- `vercel.json` rimanda ogni percorso a `index.html`, quindi anche un indirizzo inesistente
-  risponde 200.
-- Google esegue il JavaScript e legge i contenuti, ma meta per pagina, dati
-  strutturati (JSON-LD per Product/Article) e canonical vanno aggiunti nel codice.
-Queste sono modifiche al codice, non ai contenuti: proponi cosa fare, spiega l'effetto, falle
-una alla volta e verificale con `pnpm build` + `pnpm preview`.
+- **Pre-rendering.** Alla fine di ogni `pnpm build`, `scripts/prerender.mjs` (avviato da un
+  plugin in `vite.config.ts`) scrive un file HTML per pagina con il testo già dentro: così
+  anche chi non esegue JavaScript (ChatGPT, Perplexity, Claude e molti altri crawler) legge la
+  pagina. Usa `src/entry-server.tsx` per rendere l'app in Node. Nel browser non cambia niente:
+  `main.tsx` ridisegna l'app sopra quell'HTML.
+- Output in `dist/`: `index.html` (home), `blog.html`, `blog/<id>.html`, `product/<id>.html`,
+  le pagine legali, `spa.html` (la shell vuota per tutti gli altri indirizzi) e `sitemap.xml`.
+  `vercel.json` ha `cleanUrls: true`, quindi `/blog/<id>` serve `blog/<id>.html`; tutto il
+  resto va a `spa.html`. Un indirizzo inesistente risponde comunque 200.
+- Per ogni pagina lo script mette titolo, meta description, Open Graph, canonical, hreflang
+  (articoli tradotti) e dati strutturati JSON-LD (Organization/WebSite in home, Product sui
+  prodotti, BlogPosting sugli articoli). Titoli e descrizioni degli articoli vengono da
+  `seoTitle`/`metaDescription` in `articles.json`; quelli delle altre pagine sono nello script.
+  Se aggiungi una pagina o cambi il titolo di una pagina nel codice, aggiornalo anche lì.
+- `sitemap.xml` si rigenera a ogni build: nuovi articoli e prodotti entrano da soli.
+  `public/robots.txt` lascia tutto aperto e indica la sitemap.
+- Per controllare: dopo `pnpm build`, apri un file in `dist/blog/` e verifica che dentro
+  `<div id="root">` ci sia il testo dell'articolo. `pnpm preview` non applica `cleanUrls`:
+  lì gli indirizzi senza `.html` mostrano la shell vuota, è normale.
+Le modifiche a SEO tecnica sono modifiche al codice, non ai contenuti: proponi cosa fare,
+spiega l'effetto, falle una alla volta e verificale con `pnpm build`.
 
 ## Pubblicare
 

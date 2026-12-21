@@ -1,7 +1,27 @@
-import { defineConfig } from 'vite'
+import { defineConfig, build, type Plugin } from 'vite'
 import path from 'path'
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
+
+// After every production build, write a ready-made HTML file per page so
+// search engines and AI assistants can read the site without running
+// JavaScript. See scripts/prerender.mjs.
+function prerenderPages(): Plugin {
+  return {
+    name: 'piantasia-prerender',
+    apply: 'build',
+    writeBundle: {
+      sequential: true,
+      order: 'post',
+      async handler() {
+        // Skip the inner server build that prerender.mjs itself runs.
+        if (process.env.PIANTASIA_PRERENDER_INNER) return
+        const { prerender } = await import('./scripts/prerender.mjs')
+        await prerender({ build })
+      },
+    },
+  }
+}
 
 export default defineConfig({
   plugins: [
@@ -9,6 +29,7 @@ export default defineConfig({
     // Tailwind is not being actively used – do not remove them
     react(),
     tailwindcss(),
+    prerenderPages(),
   ],
   resolve: {
     alias: {

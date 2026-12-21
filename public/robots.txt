@@ -1,0 +1,5 @@
+# Every page is open to search engines and AI assistants.
+User-agent: *
+Allow: /
+
+Sitemap: https://piantasia.eu/sitemap.xml
