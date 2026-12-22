@@ -10,6 +10,7 @@ import { CartProvider } from './app/cart/CartContext';
 
 export { articles, translationsOf, DEFAULT_LANGUAGE } from './data/articles';
 export { products } from './data/products';
+export { SHIPPING_COUNTRIES } from './data/shipping';
 
 export function render(url: string): string {
   return renderToString(

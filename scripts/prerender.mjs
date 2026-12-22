@@ -117,6 +117,36 @@ export async function prerender({ build }) {
     ],
   });
 
+  // Shipping and returns, shared by every product offer. Rates come from
+  // src/data/shipping.ts (grouped by price); the return terms mirror the
+  // Return Policy page: 14 days, by mail, return shipping paid by the customer.
+  const shippingCountries = app.SHIPPING_COUNTRIES.map((c) => c.code);
+  const byRate = new Map();
+  for (const c of app.SHIPPING_COUNTRIES) {
+    byRate.set(c.amountCents, [...(byRate.get(c.amountCents) ?? []), c.code]);
+  }
+  const shippingDetails = [...byRate].map(([cents, codes]) => ({
+    '@type': 'OfferShippingDetails',
+    shippingRate: {
+      '@type': 'MonetaryAmount',
+      value: (cents / 100).toFixed(2),
+      currency: 'EUR',
+    },
+    shippingDestination: codes.map((code) => ({
+      '@type': 'DefinedRegion',
+      addressCountry: code,
+    })),
+  }));
+  const returnPolicy = {
+    '@type': 'MerchantReturnPolicy',
+    applicableCountry: shippingCountries,
+    returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+    merchantReturnDays: 14,
+    returnMethod: 'https://schema.org/ReturnByMail',
+    returnFees: 'https://schema.org/ReturnShippingFees',
+    merchantReturnLink: `${SITE}/return-policy`,
+  };
+
   for (const product of app.products) {
     const description = summarise(
       [product.descriptor || product.tagline, product.description?.split('\n\n')[0]]
@@ -151,6 +181,8 @@ export async function prerender({ build }) {
             price,
             availability: 'https://schema.org/InStock',
             seller: { '@id': ORGANIZATION['@id'] },
+            shippingDetails,
+            hasMerchantReturnPolicy: returnPolicy,
           },
         },
       ],
