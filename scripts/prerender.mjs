@@ -125,6 +125,19 @@ export async function prerender({ build }) {
   for (const c of app.SHIPPING_COUNTRIES) {
     byRate.set(c.amountCents, [...(byRate.get(c.amountCents) ?? []), c.code]);
   }
+  // Mirrors the Shipping Policy page: shipped within 2–5 working days,
+  // delivered within 5 working days of dispatch.
+  const deliveryTime = {
+    '@type': 'ShippingDeliveryTime',
+    handlingTime: { '@type': 'QuantitativeValue', minValue: 2, maxValue: 5, unitCode: 'DAY' },
+    transitTime: { '@type': 'QuantitativeValue', minValue: 1, maxValue: 5, unitCode: 'DAY' },
+    businessDays: {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'].map(
+        (d) => `https://schema.org/${d}`
+      ),
+    },
+  };
   const shippingDetails = [...byRate].map(([cents, codes]) => ({
     '@type': 'OfferShippingDetails',
     shippingRate: {
@@ -136,6 +149,7 @@ export async function prerender({ build }) {
       '@type': 'DefinedRegion',
       addressCountry: code,
     })),
+    deliveryTime,
   }));
   const returnPolicy = {
     '@type': 'MerchantReturnPolicy',
@@ -143,7 +157,7 @@ export async function prerender({ build }) {
     returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
     merchantReturnDays: 14,
     returnMethod: 'https://schema.org/ReturnByMail',
-    returnFees: 'https://schema.org/ReturnShippingFees',
+    returnFees: 'https://schema.org/ReturnFeesCustomerResponsibility',
     merchantReturnLink: `${SITE}/return-policy`,
   };
 

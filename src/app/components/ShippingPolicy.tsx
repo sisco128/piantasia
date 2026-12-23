@@ -4,6 +4,9 @@ import { ArrowLeft } from 'lucide-react';
 import { Header } from './Header';
 import { Footer } from './Footer';
 import { useDocumentTitle } from '@/lib/useDocumentTitle';
+import { SHIPPING_COUNTRIES } from '@/data/shipping';
+
+const formatRate = (cents: number) => `€${(cents / 100).toFixed(2)}`;
 
 export function ShippingPolicy() {
   useDocumentTitle('Shipping Policy | Piantasia');
@@ -30,7 +33,7 @@ export function ShippingPolicy() {
         </h1>
 
         <p className="font-sans text-sm text-[#2B5142]/75 mb-12">
-          Last updated: March 2026
+          Last updated: December 2026
         </p>
 
         <div className="space-y-10">
@@ -39,7 +42,7 @@ export function ShippingPolicy() {
               Preparation and dispatch
             </h2>
             <p className="font-sans text-base text-[#2B5142]/80 leading-relaxed">
-              Orders are prepared in small batches and shipped within a few working days.
+              Orders are prepared in small batches and shipped within 2–5 working days.
             </p>
           </section>
 
@@ -47,9 +50,34 @@ export function ShippingPolicy() {
             <h2 className="font-sans text-xs uppercase tracking-widest text-[#2B5142]/75 mb-4">
               Delivery times
             </h2>
-            <p className="font-sans text-base text-[#2B5142]/80 leading-relaxed">
-              Shipping times may vary depending on the destination.
+            <p className="font-sans text-base text-[#2B5142]/80 leading-relaxed mb-4">
+              Once shipped, orders arrive within 5 working days.
             </p>
+            <p className="font-sans text-base text-[#2B5142]/80 leading-relaxed">
+              All shipments are tracked.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="font-sans text-xs uppercase tracking-widest text-[#2B5142]/75 mb-4">
+              Shipping rates
+            </h2>
+            <table className="w-full font-sans text-base text-[#2B5142]/80">
+              <thead>
+                <tr className="border-b border-[#2B5142]/20 text-left">
+                  <th scope="col" className="py-2 font-medium text-[#2B5142]">Country</th>
+                  <th scope="col" className="py-2 font-medium text-[#2B5142] text-right">Shipping</th>
+                </tr>
+              </thead>
+              <tbody>
+                {SHIPPING_COUNTRIES.map((country) => (
+                  <tr key={country.code} className="border-b border-[#2B5142]/10">
+                    <td className="py-2">{country.label}</td>
+                    <td className="py-2 text-right tabular-nums">{formatRate(country.amountCents)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </section>
 
           <section>
