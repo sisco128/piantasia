@@ -54,7 +54,7 @@ export function ShippingPolicy() {
               Once shipped, orders arrive within 5 working days.
             </p>
             <p className="font-sans text-base text-[#2B5142]/80 leading-relaxed">
-              All shipments are tracked.
+              All shipments are tracked: once your order ships, you will receive an email with the tracking link.
             </p>
           </section>
 
