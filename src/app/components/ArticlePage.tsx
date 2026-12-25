@@ -30,16 +30,24 @@ const blockRenderers: BlocksComponents = {
       { className: 'font-heading text-2xl lg:text-3xl text-[#2B5142] mt-8 mb-3' },
       children
     ),
-  link: ({ children, url }) => (
-    <a
-      href={url}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="text-[#8B7BA8] underline underline-offset-2 hover:text-[#2B5142]"
-    >
-      {children}
-    </a>
-  ),
+  // Links to piantasia.eu open in the same tab, as in-app navigation;
+  // links to other sites open in a new tab.
+  link: ({ children, url }) => {
+    const internal = url.match(/^(?:https?:\/\/(?:www\.)?piantasia\.eu)?(\/.*)?$/);
+    const className = 'text-[#8B7BA8] underline underline-offset-2 hover:text-[#2B5142]';
+    if (internal) {
+      return (
+        <Link to={internal[1] || '/'} className={className}>
+          {children}
+        </Link>
+      );
+    }
+    return (
+      <a href={url} target="_blank" rel="noopener noreferrer" className={className}>
+        {children}
+      </a>
+    );
+  },
   list: ({ children, format }) =>
     format === 'ordered' ? (
       <ol className="list-decimal pl-6 mb-5 space-y-1 text-[#2B5142]">{children}</ol>
