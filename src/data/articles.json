@@ -774,6 +774,29 @@
             "text": "."
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Wondering what really changes when you smoke herbs instead of tobacco? I talk about it honestly in "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/blog/smoking-herbs-instead-of-tobacco",
+            "children": [
+              {
+                "type": "text",
+                "text": "this article"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ]
       }
     ],
     "author": "Annalisa",
@@ -2901,6 +2924,29 @@
             "text": "."
           }
         ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Du fragst dich, was sich wirklich ändert, wenn du Kräuter statt Tabak rauchst? Darüber schreibe ich ehrlich in "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/blog/kraeuter-rauchen-statt-tabak",
+            "children": [
+              {
+                "type": "text",
+                "text": "diesem Artikel"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ]
       }
     ],
     "author": "Annalisa",
@@ -3327,6 +3373,29 @@
               {
                 "type": "text",
                 "text": "piantasia.eu"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Ti chiedi cosa cambia davvero fumando erbe al posto del tabacco? Ne parlo con onestà in "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/blog/fumare-erbe-al-posto-del-tabacco",
+            "children": [
+              {
+                "type": "text",
+                "text": "questo articolo"
               }
             ]
           },
@@ -4842,6 +4911,29 @@
               {
                 "type": "text",
                 "text": "piantasia.eu"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Tu te demandes ce qui change vraiment quand on fume des plantes à la place du tabac ? J'en parle honnêtement dans "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/blog/fumer-des-plantes-a-la-place-du-tabac",
+            "children": [
+              {
+                "type": "text",
+                "text": "cet article"
               }
             ]
           },
