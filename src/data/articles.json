@@ -311,7 +311,7 @@
             "italic": true
           },
           {
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "type": "link",
             "children": [
               {
@@ -391,8 +391,46 @@
         "type": "paragraph",
         "children": [
           {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-01",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 01"
+              }
+            ]
+          },
+          {
             "type": "text",
-            "text": "Blend 01 is fresh and minty, made for daytime. Blend 02 is soft and floral, made for the evening. Blend 03 is clean and neutral."
+            "text": " is fresh and minty, made for daytime. "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-02",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 02"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": " is soft and floral, made for the evening. "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-03",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 03"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": " is clean and neutral."
           }
         ]
       },
@@ -655,7 +693,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu/blog",
+            "url": "https://piantasia.eu/blog/going-out-with-friends-piantasia",
             "children": [
               {
                 "type": "text",
@@ -678,7 +716,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu/blog",
+            "url": "https://piantasia.eu/blog/fabiennes-last-cigarette",
             "children": [
               {
                 "type": "text",
@@ -701,7 +739,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu/blog",
+            "url": "https://piantasia.eu/blog/julian-evening-ritual",
             "children": [
               {
                 "type": "text",
@@ -729,7 +767,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -761,7 +799,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -926,7 +964,21 @@
         "children": [
           {
             "type": "text",
-            "text": "Il Blend 02 è il nostro blend più morbido: foglia di lampone, lavanda, camomilla, passiflora, altea e damiana. Lavanda e camomilla sono piante che da sempre si associano al rilassamento e alla sera."
+            "text": "Il "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-02",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 02"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": " è il nostro blend più morbido: foglia di lampone, lavanda, camomilla, passiflora, altea e damiana. Lavanda e camomilla sono piante che da sempre si associano al rilassamento e alla sera."
           }
         ]
       },
@@ -1027,7 +1079,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -1059,7 +1111,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -1191,7 +1243,21 @@
         "children": [
           {
             "type": "text",
-            "text": "Sein Favorit ist Blend 01: frisch und leicht, mit Pfefferminze, Königskerze, Himbeerblatt, Zitronenmelisse, Eibisch und Damiana."
+            "text": "Sein Favorit ist "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-01",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 01"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": ": frisch und leicht, mit Pfefferminze, Königskerze, Himbeerblatt, Zitronenmelisse, Eibisch und Damiana."
           }
         ]
       },
@@ -1274,7 +1340,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -1306,7 +1372,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -1446,8 +1512,18 @@
         "type": "paragraph",
         "children": [
           {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-02",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 02"
+              }
+            ]
+          },
+          {
             "type": "text",
-            "text": "Blend 02 ist unser weichster Blend: Himbeerblatt, Lavendel, Kamille, Passionsblume, Eibisch und Damiana. Lavendel und Kamille sind Pflanzen, die seit jeher mit Entspannung und dem Abend verbunden werden."
+            "text": " ist unser weichster Blend: Himbeerblatt, Lavendel, Kamille, Passionsblume, Eibisch und Damiana. Lavendel und Kamille sind Pflanzen, die seit jeher mit Entspannung und dem Abend verbunden werden."
           }
         ]
       },
@@ -1548,7 +1624,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -1580,7 +1656,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -1720,8 +1796,18 @@
         "type": "paragraph",
         "children": [
           {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-02",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 02"
+              }
+            ]
+          },
+          {
             "type": "text",
-            "text": "Blend 02 is our softest blend: raspberry leaf, lavender, chamomile, passionflower, marshmallow leaf and damiana. Lavender and chamomile are plants that have long been associated with relaxation and the evening."
+            "text": " is our softest blend: raspberry leaf, lavender, chamomile, passionflower, marshmallow leaf and damiana. Lavender and chamomile are plants that have long been associated with relaxation and the evening."
           }
         ]
       },
@@ -1822,7 +1908,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -1854,7 +1940,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -2164,7 +2250,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -2476,7 +2562,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -2553,8 +2639,46 @@
         "type": "paragraph",
         "children": [
           {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-01",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 01"
+              }
+            ]
+          },
+          {
             "type": "text",
-            "text": "Blend 01 ist frisch und minzig, gemacht für den Tag. Blend 02 ist weich und blumig, gemacht für den Abend. Blend 03 ist klar und neutral."
+            "text": " ist frisch und minzig, gemacht für den Tag. "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-02",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 02"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": " ist weich und blumig, gemacht für den Abend. "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-03",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 03"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": " ist klar und neutral."
           }
         ]
       },
@@ -2817,7 +2941,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu/blog",
+            "url": "https://piantasia.eu/blog/wieder-ausgehen-ohne-zigaretten",
             "children": [
               {
                 "type": "text",
@@ -2836,7 +2960,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu/blog",
+            "url": "https://piantasia.eu/blog/fabiennes-letzte-zigarette",
             "children": [
               {
                 "type": "text",
@@ -2855,7 +2979,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu/blog",
+            "url": "https://piantasia.eu/blog/julian-abendritual",
             "children": [
               {
                 "type": "text",
@@ -2879,7 +3003,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -2911,7 +3035,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -3011,7 +3135,49 @@
         "children": [
           {
             "type": "text",
-            "text": "Il Blend 01 è fresco e mentolato, pensato per il giorno. Il Blend 02 è morbido e floreale, pensato per la sera. Il Blend 03 è pulito e neutro."
+            "text": "Il "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-01",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 01"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": " è fresco e mentolato, pensato per il giorno. Il "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-02",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 02"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": " è morbido e floreale, pensato per la sera. Il "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-03",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 03"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": " è pulito e neutro."
           }
         ]
       },
@@ -3274,7 +3440,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu/blog",
+            "url": "https://piantasia.eu/blog/uscire-con-gli-amici-senza-sigarette",
             "children": [
               {
                 "type": "text",
@@ -3293,7 +3459,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu/blog",
+            "url": "https://piantasia.eu/blog/ultima-sigaretta-fabienne",
             "children": [
               {
                 "type": "text",
@@ -3312,7 +3478,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu/blog",
+            "url": "https://piantasia.eu/blog/julian-rituale-della-sera",
             "children": [
               {
                 "type": "text",
@@ -3336,7 +3502,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -3368,7 +3534,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -3524,7 +3690,21 @@
         "children": [
           {
             "type": "text",
-            "text": "His favourite is Blend 01: fresh and light, with peppermint, mullein, raspberry leaf, lemon balm, marshmallow and damiana."
+            "text": "His favourite is "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-01",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 01"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": ": fresh and light, with peppermint, mullein, raspberry leaf, lemon balm, marshmallow and damiana."
           }
         ]
       },
@@ -3607,7 +3787,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -3639,7 +3819,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -3771,7 +3951,21 @@
         "children": [
           {
             "type": "text",
-            "text": "Il suo preferito è il Blend 01: fresco e leggero, con menta piperita, verbasco, foglia di lampone, melissa, altea e damiana."
+            "text": "Il suo preferito è il "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-01",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 01"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": ": fresco e leggero, con menta piperita, verbasco, foglia di lampone, melissa, altea e damiana."
           }
         ]
       },
@@ -3854,7 +4048,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -3886,7 +4080,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -4027,7 +4221,21 @@
         "children": [
           {
             "type": "text",
-            "text": "Le Blend 02 est notre blend le plus doux : feuille de framboisier, lavande, camomille, passiflore, guimauve et damiana. La lavande et la camomille sont des plantes associées depuis toujours à la détente et au soir."
+            "text": "Le "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-02",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 02"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": " est notre blend le plus doux : feuille de framboisier, lavande, camomille, passiflore, guimauve et damiana. La lavande et la camomille sont des plantes associées depuis toujours à la détente et au soir."
           }
         ]
       },
@@ -4128,7 +4336,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -4160,7 +4368,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -4470,7 +4678,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -4549,7 +4757,49 @@
         "children": [
           {
             "type": "text",
-            "text": "Le Blend 01 est frais et mentholé, pensé pour la journée. Le Blend 02 est doux et floral, pensé pour le soir. Le Blend 03 est net et neutre."
+            "text": "Le "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-01",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 01"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": " est frais et mentholé, pensé pour la journée. Le "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-02",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 02"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": " est doux et floral, pensé pour le soir. Le "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-03",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 03"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": " est net et neutre."
           }
         ]
       },
@@ -4812,7 +5062,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu/blog",
+            "url": "https://piantasia.eu/blog/sortir-entre-amis-sans-cigarettes",
             "children": [
               {
                 "type": "text",
@@ -4831,7 +5081,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu/blog",
+            "url": "https://piantasia.eu/blog/la-derniere-cigarette-de-fabienne",
             "children": [
               {
                 "type": "text",
@@ -4850,7 +5100,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu/blog",
+            "url": "https://piantasia.eu/blog/julian-rituel-du-soir",
             "children": [
               {
                 "type": "text",
@@ -4874,7 +5124,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -4906,7 +5156,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -5061,7 +5311,21 @@
         "children": [
           {
             "type": "text",
-            "text": "Son préféré, c'est le Blend 01 : frais et léger, avec menthe poivrée, molène, feuille de framboisier, mélisse, guimauve et damiana."
+            "text": "Son préféré, c'est le "
+          },
+          {
+            "type": "link",
+            "url": "https://piantasia.eu/product/blend-01",
+            "children": [
+              {
+                "type": "text",
+                "text": "Blend 01"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": " : frais et léger, avec menthe poivrée, molène, feuille de framboisier, mélisse, guimauve et damiana."
           }
         ]
       },
@@ -5144,7 +5408,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
@@ -5176,7 +5440,7 @@
           },
           {
             "type": "link",
-            "url": "https://piantasia.eu",
+            "url": "https://piantasia.eu/#products",
             "children": [
               {
                 "type": "text",
